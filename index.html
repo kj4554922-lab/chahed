@@ -41,7 +41,7 @@ button:active{transform:scale(.98)}
   <div id="guide"><div id="gesture">مدّي يدك أمام الكاميرا</div><div id="hint">حرّكي يدك لتحريك الضوء · اقرصي بإبهامك والسبابة لجمع الجزيئات · افتحي كفك لنشرها</div></div>
   <button id="stop">إيقاف الكاميرا</button>
 </div>
-<div id="start">
+
   <div class="panel">
     <div class="logo">LIGHTFLOW</div>
     <div class="sub">تجربة تفاعلية تتحكمين فيها بالضوء والجزيئات باستخدام حركة يدك أمام الكاميرا، دون لمس الشاشة.</div>
@@ -49,9 +49,9 @@ button:active{transform:scale(.98)}
     <div class="small">سيطلب المتصفح إذن استخدام الكاميرا. يلزم اتصال بالإنترنت لتحميل نموذج تتبّع اليد، وفتح الصفحة عبر HTTPS أو localhost.</div>
     <div id="err"></div>
   </div>
-</div>
-<script type="module">
-const video=document.querySelector('#camera'), canvas=document.querySelector('#particles'), ctx=canvas.getContext('2d');
+
+
+
 const start=document.querySelector('#start'), go=document.querySelector('#go'), statusEl=document.querySelector('#status'), gestureEl=document.querySelector('#gesture'), stopBtn=document.querySelector('#stop'), err=document.querySelector('#err');
 let stream=null, landmarker=null, raf=0, running=false, hand={x:.5,y:.5,seen:false,pinch:false,open:false}, particles=[], W=0,H=0,DPR=1, lastDetect=0, lastResult=null;
 const N=850;
